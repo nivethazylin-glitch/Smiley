@@ -112,13 +112,13 @@ EX-07
   </script>
 </body>
 </html>
-```g
+```
 
 
 
 
 ## OUTPUT
-![alt text](image.png)
+![alt text](<Screenshot 2026-12-09 202152.png>)
 
 
 ## RESULT
